@@ -1,4 +1,4 @@
-# P4Control
+# P4Control (FROM THE SC)
 
 This repository contains the artifacts for the paper titled "P4Control: Line-Rate Cross-Host Attack Prevention via In-Network Information Flow Control Enabled by Programmable Switches and eBPF", accepted at 45th IEEE Symposium on Security and Privacy (IEEE S&P / Oakland), 2024. For questions, please reach out to [Osama Bajaber](mailto:obajaber@vt.edu).
 
